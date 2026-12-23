@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="fi">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Tuntikorttisovellus</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+     <div class="container">
+     <header>
+              <h1>Tuntikortit</h1>
+    </header>
+    
+    <main id="main-view">
+        <input type="text" id="search-input" placeholder="Etsi nimellä..."> 
+        <button id="add-customer-btn">Lisää asiakas</button>
+
+        <div id="customer-list">
+            <!-- Asiakaslista renderöidään tähän -->
+        </div>
+        <div class="backup-section">
+                <button id="export-btn">Lataa varmuuskopio</button>
+                <button id="import-btn">Palauta varmuuskopio</button>
+                <input type="file" id="import-file" accept=".json" class="hidden">
+            </div>
+     </main>
+     <!-- 3. Uuden asiakkaan lisäysnäkymä -->
+        <section id="add-view" class="hidden">
+            <h2>Uusi asiakas</h2>
+            <input type="text" id="new-name" placeholder="Asiakkaan nimi">
+            <input type="number" id="new-credits" placeholder="Kertamäärä (esim. 10)" value="10">
+            <button id="save-customer-btn">Tallenna</button>
+            <button id="cancel-add-btn">Peruuta</button>
+        </section>
+
+        <!-- 4. Yksittäisen kortin näkymä -->
+        <section id="card-view" class="hidden">
+            <button id="back-btn">← Takaisin listaan</button>
+            <h2 id="card-name">Asiakkaan nimi</h2>
+            <div class="credits-display">
+                <span id="card-credits">0</span> kertaa jäljellä
+            </div>
+            
+            <button id="use-credit-btn">−1 tunti (käytetty)</button>
+            <button id="undo-btn">Peru viimeisin</button>
+            
+            <div class="add-more-buttons">
+                <button id="add-5-btn">+5</button>
+                <button id="add-10-btn">+10</button>
+            </div>
+            
+            <ul id="history-list">
+                <!-- Historia tulee tähän -->
+            </ul>
+
+            <button id="delete-customer-btn">Poista asiakas</button>
+        </section>
+     </div>
+    
+    <script src="script.js">
+    </script>
+    </body>
+</html>
