@@ -25,10 +25,15 @@
                 <input type="file" id="import-file" accept=".json" class="hidden">
             </div>
      </main>
-     <!-- 3. Uuden asiakkaan lisäysnäkymä -->
+    <!-- 3. Uuden asiakkaan lisäysnäkymä -->
         <section id="add-view" class="hidden">
             <h2>Uusi asiakas</h2>
             <input type="text" id="new-name" placeholder="Asiakkaan nimi">
+            <select id="new-card-type">
+                <option value="credits">Kertakortti (esim. 10x)</option>
+                <option value="month1">Kuukausikortti (1 kk)</option>
+                <option value="month3">3 kuukauden kortti (3 kk)</option>
+            </select>
             <input type="number" id="new-credits" placeholder="Kertamäärä (esim. 10)" value="10">
             <button id="save-customer-btn">Tallenna</button>
             <button id="cancel-add-btn">Peruuta</button>
@@ -38,16 +43,27 @@
         <section id="card-view" class="hidden">
             <button id="back-btn">← Takaisin listaan</button>
             <h2 id="card-name">Asiakkaan nimi</h2>
-            <div class="credits-display">
+           <div class="credits-display">
                 <span id="card-credits">0</span> kertaa jäljellä
             </div>
-            
-            <button id="use-credit-btn">−1 tunti (käytetty)</button>
-            <button id="undo-btn">Peru viimeisin</button>
-            
-            <div class="add-more-buttons">
-                <button id="add-5-btn">+5</button>
-                <button id="add-10-btn">+10</button>
+
+            <div id="credits-controls">
+                <button id="use-credit-btn">−1 tunti (käytetty)</button>
+                <button id="undo-btn">Peru viimeisin</button>
+                <div class="add-more-buttons">
+                    <button id="add-5-btn">+5</button>
+                    <button id="add-10-btn">+10</button>
+                </div>
+            </div>
+
+            <div id="time-controls" class="hidden">
+                <button id="log-visit-btn">Merkitse käynti muistiin</button>
+                <div class="add-more-buttons">
+                    <button id="extend-1m-btn">+1 kk</button>
+                    <button id="extend-3m-btn">+3 kk</button>
+                </div>
+            </div>
+            </div>
             </div>
             
             <ul id="history-list">

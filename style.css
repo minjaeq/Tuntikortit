@@ -138,3 +138,12 @@ button:active {
     font-size: 15px;
     padding: 12px;
 }
+select {
+    width: 100%;
+    padding: 14px;
+    font-size: 18px;
+    border: 2px solid #ccc;
+    border-radius: 10px;
+    margin-bottom: 12px;
+    background: #fff;
+}
